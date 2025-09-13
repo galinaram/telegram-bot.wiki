@@ -20,7 +20,7 @@ CREATE INDEX idx_notification_sent ON notification_task(is_sent);
 CREATE INDEX idx_notification_chat ON notification_task(chat_id);
 ```
 
-Миграции с Liquibase
+## Миграции с Liquibase
 
 Файл: src/main/resources/liquibase/changelog.yml
 ```yaml
