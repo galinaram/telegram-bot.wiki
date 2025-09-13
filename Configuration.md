@@ -53,4 +53,4 @@ export DATABASE_PASSWORD="1234"
 
     0 0 * * * * - каждый час
 
-[⬅️ Назад](Getting-started) | [Далее 🔧](Api-reference)
+[⬅️ Назад](Getting-Started) | [Далее 🔧](API-Reference)
