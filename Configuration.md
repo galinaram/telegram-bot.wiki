@@ -42,7 +42,7 @@ export TELEGRAM_BOT_TOKEN="your_token"
 export DATABASE_URL="jdbc:postgresql://localhost:5432/telegram"
 export DATABASE_USERNAME="postgres"
 export DATABASE_PASSWORD="1234"
-```
+
 # Настройка расписания
 
 Формат cron-выражения для проверки напоминаний:
