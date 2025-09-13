@@ -25,7 +25,7 @@ GRANT ALL PRIVILEGES ON DATABASE telegram TO telegram_user;
 ```
 
 ## Шаг 3: Запуск приложения
-```bash
+
 # Клонирование репозитория
 git clone https://github.com/your-username/telegram-bot.git
 cd telegram-bot
