@@ -43,5 +43,5 @@ SELECT COUNT(*) FROM notification_task WHERE is_sent = false;
 
 # Очистка старых напоминаний
 DELETE FROM notification_task WHERE datetime < NOW() - INTERVAL '30 days';
-``
+```
 [⬅️ Назад к главной](https://home/)
