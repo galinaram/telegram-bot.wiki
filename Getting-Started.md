@@ -26,23 +26,26 @@ GRANT ALL PRIVILEGES ON DATABASE telegram TO telegram_user;
 
 ## Шаг 3: Запуск приложения
 
+```bash
 # Клонирование репозитория
 git clone https://github.com/your-username/telegram-bot.git
 cd telegram-bot
+
+# Сборка проекта с помощью Maven
+mvn clean package
 
 # Настройка конфигурации
 # Отредактируйте application.properties с вашими данными
 
 # Запуск приложения
 mvn spring-boot:run
+```
 
 ## Шаг 4: Проверка работы
 
-    Найдите вашего бота в Telegram
-
-    Отправьте команду /start
-
-    Создайте напоминание: 01.01.2025 20:00 Тестовое напоминание
+1. Найдите вашего бота в Telegram
+2. Отправьте команду /start
+3. Создайте напоминание: 01.01.2025 20:00 Тестовое напоминание
 
 ✅ Бот готов к работе!
 
