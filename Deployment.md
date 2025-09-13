@@ -59,4 +59,4 @@ git push heroku main
 logging.level.pro.sky.telegrambot=DEBUG
 logging.file.name=bot.log
 ```
-[⬅️ Назад](https://database/) | [Далее ❓](https://faq/)
+[⬅️ Назад](Database) | [Далее ❓](FAQ)
