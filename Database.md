@@ -52,4 +52,4 @@ public class Notifications {
     // getters и setters
 }
 ```
-[⬅️ Назад](https://api-reference/) | [Далее 🐳](https://deployment/)
+[⬅️ Назад](API-Reference) | [Далее 🐳](Deployment)
