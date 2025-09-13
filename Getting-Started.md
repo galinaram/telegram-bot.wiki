@@ -49,4 +49,4 @@ mvn spring-boot:run
 
 ✅ Бот готов к работе!
 
-[⬅️ Назад к главной](https://home/) | [Далее ⚙️](Configuration)
+[⬅️ Назад к главной](Home) | [Далее ⚙️](Configuration)
