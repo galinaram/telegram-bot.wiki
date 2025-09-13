@@ -22,10 +22,10 @@
 CREATE DATABASE telegram;
 CREATE USER telegram_user WITH PASSWORD 'your_password';
 GRANT ALL PRIVILEGES ON DATABASE telegram TO telegram_user;
+```
 
 ## Шаг 3: Запуск приложения
-bash
-
+```bash
 # Клонирование репозитория
 git clone https://github.com/your-username/telegram-bot.git
 cd telegram-bot
